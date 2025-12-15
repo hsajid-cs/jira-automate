@@ -1,0 +1,21 @@
+task_name,description,notes,start_date,end_date,assignee_email,progress
+Design Database Schema,Create initial database design,,2024-01-15,2024-01-20,john.doe@example.com,100
+Setup Development Environment,Configure dev tools and dependencies,,2024-01-21,2024-01-25,jane.smith@example.com,100
+Implement User Authentication,Build login and registration system,,2024-01-26,2024-02-05,john.doe@example.com,100
+Create API Endpoints,Develop REST API for core features,,2024-02-06,2024-02-15,jane.smith@example.com,100
+Frontend UI Design,Design user interface mockups,,2024-02-16,2024-02-25,alice.johnson@example.com,100
+Implement Dashboard,Build main dashboard page,,2024-02-26,2024-03-10,john.doe@example.com,100
+Add Data Validation,Implement input validation logic,,2024-03-11,2024-03-15,jane.smith@example.com,100
+Write Unit Tests,Create test suite for backend,,2024-03-16,2024-03-25,alice.johnson@example.com,100
+Setup CI/CD Pipeline,Configure automated deployment,,2024-03-26,2024-04-05,john.doe@example.com,100
+Performance Optimization,Optimize database queries,,2024-04-06,2024-04-15,jane.smith@example.com,100
+Security Audit,Review security vulnerabilities,,2024-04-16,2024-04-20,alice.johnson@example.com,100
+Mobile Responsive Design,Make UI mobile-friendly,,2024-04-21,2024-05-01,john.doe@example.com,100
+Add Analytics Dashboard,Implement usage analytics,,2024-05-02,2024-05-12,jane.smith@example.com,100
+User Documentation,Write user guide and API docs,,2024-05-13,2024-05-20,alice.johnson@example.com,100
+Beta Testing Phase,Conduct user acceptance testing,,2024-05-21,2024-05-30,john.doe@example.com,100
+Bug Fixes,Address issues from beta testing,,2024-05-31,2024-06-10,jane.smith@example.com,100
+Deploy to Production,Launch application to production,,2024-06-11,2024-06-15,alice.johnson@example.com,100
+Monitor Performance,Track system metrics post-launch,,2024-06-16,2024-06-20,john.doe@example.com,100
+Gather User Feedback,Collect feedback from users,,2024-06-21,2024-06-25,jane.smith@example.com,100
+Plan Next Features,Plan upcoming feature releases,,2024-06-26,2024-06-30,alice.johnson@example.com,100

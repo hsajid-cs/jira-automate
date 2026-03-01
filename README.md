@@ -19,8 +19,8 @@ Automate JIRA issue creation and worklog entries from CSV data.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd JIRA-AUTO
+git clone [<repository-url>](https://github.com/hsajid-cs/jira-automate.git)
+cd jira-automate
 ```
 
 2. Install dependencies:
